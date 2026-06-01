@@ -1,4 +1,4 @@
-{ "label": "lock",      "action": "lockscreen.sh",               "text": "Lock",      "keybind": "l" }
-{ "label": "logout",    "action": "hyde-shell logout",           "text": "Logout",    "keybind": "e" }
-{ "label": "reboot",    "action": "systemctl reboot",            "text": "Reboot",    "keybind": "r" }
-{ "label": "shutdown",  "action": "systemctl poweroff",          "text": "Shutdown",  "keybind": "s" }
+{ "label": "lock",      "action": "lockscreen.sh",               "text": "lock",     "keybind": "l" }
+{ "label": "logout",    "action": "hyde-shell logout",           "text": "lout",     "keybind": "e" }
+{ "label": "reboot",    "action": "systemctl reboot",            "text": "rbot",    "keybind": "r" }
+{ "label": "shutdown",  "action": "systemctl poweroff",          "text": "sdwn",     "keybind": "s" }

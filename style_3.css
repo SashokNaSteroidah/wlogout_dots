@@ -1,50 +1,33 @@
-@import "$HOME/.config/waybar/theme.css";
-
 * {
     background-image: none;
-    font-size: ${fntSize}px;
+    font-size: 16px;
+    font-family: JetBrains Mono Nerd Font;
 }
 
+@import "$HOME/.config/waybar/theme.css";
+
 window {
-    background-color: transparent;
+    background-color: unset;
+    margin: 100px 500px;
 }
 
 button {
     color: ${BtnCol};
+    outline-style: none;
     background-color: @main-bg;
-
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: 25%;
-
-    margin: 5px 20px;
-    padding: 16px 32px;
-
-    min-width: 200px;
-    min-height: 60px;
+    border: none;
+    border-radius: 8px;
+    box-shadow: none;
+    text-shadow: none;
+    margin: 5px 800px;
+    padding: 8px 240px 8px 0;
 }
 
-button:focus,
-button:active {
+button:focus {
     background-color: @wb-act-bg;
 }
 
+
 button:hover {
     background-color: @wb-hvr-bg;
-}
-
-#lock {
-    background-image: image(url("$HOME/.config/wlogout/icons/lock_${BtnCol}.png"), url("/usr/share/wlogout/icons/lock.png"), url("/usr/local/share/wlogout/icons/lock.png"));
-}
-
-#logout {
-    background-image: image(url("$HOME/.config/wlogout/icons/logout_${BtnCol}.png"), url("/usr/share/wlogout/icons/logout.png"), url("/usr/local/share/wlogout/icons/logout.png"));
-}
-
-#shutdown {
-    background-image: image(url("$HOME/.config/wlogout/icons/shutdown_${BtnCol}.png"), url("/usr/share/wlogout/icons/shutdown.png"), url("/usr/local/share/wlogout/icons/shutdown.png"));
-}
-
-#reboot {
-    background-image: image(url("$HOME/.config/wlogout/icons/reboot_${BtnCol}.png"), url("/usr/share/wlogout/icons/reboot.png"), url("/usr/local/share/wlogout/icons/reboot.png"));
 }
