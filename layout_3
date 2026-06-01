@@ -1,0 +1,23 @@
+{
+    "label": "lock",
+    "action": "lockscreen.sh",
+    "keybind": "l"
+}
+
+{
+    "label": "logout",
+    "action": "hyde-shell logout",
+    "keybind": "e"
+}
+
+{
+    "label": "shutdown",
+    "action": "systemctl poweroff",
+    "keybind": "s"
+}
+
+{
+    "label": "reboot",
+    "action": "systemctl reboot",
+    "keybind": "r"
+}
